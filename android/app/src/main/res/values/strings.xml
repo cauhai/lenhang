@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">vite-capacitor-hot-loading</string>
+    <string name="title_activity_main">vite-capacitor-hot-loading</string>
+    <string name="package_name">com.atb.hotload</string>
+    <string name="custom_url_scheme">com.atb.hotload</string>
+</resources>

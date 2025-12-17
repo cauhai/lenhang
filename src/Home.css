@@ -1,0 +1,6 @@
+.home {
+  background: white;
+  font-size: 24px;
+  padding: 1rem;
+  margin-top: 1rem; /* avoid mobile top status bar */
+}

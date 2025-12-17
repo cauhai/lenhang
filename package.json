@@ -1,0 +1,24 @@
+{
+  "name": "lenhang",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "build-mobile": "npm run build && npx capacitor sync"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.3.0",
+    "@vitejs/plugin-react": "^4.5.1",
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.3.0",
+    "@capacitor/core": "^7.3.0",
+    "@capacitor/ios": "^7.3.0",
+    "@capacitor/splash-screen": "^7.0.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
